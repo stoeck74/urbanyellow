@@ -45,6 +45,7 @@
     "sections": {
       "approach": "Approach",
       "public": "Public commission",
+      "publications": "Publications",
       "activity": "Activity",
       "works": "List of works",
       "colophon": "Colophon",
@@ -55,6 +56,10 @@
     "texts": {
       "approach": "Develops URBAN YELLOW since 2020, a personal photographic research around the insertion of a recurring figure in contemporary architecture.",
       "public": "Territorial variation of the URBAN YELLOW series, commissioned by Paris-Saclay agglomeration.",
+      "publications_list": [
+        { "year": "2026", "name": "L'Œil de la Photographie", "type": "online" },
+        { "year": "2026", "name": "Openeye Magazine", "type": "forthcoming, September" }
+      ],
       "activity": "Architectural and design photographer since 2019, Annecy.",
       "works_desc": "Photographs, pigment prints on Hahnemühle paper. Edition of 13 + 2AP. Available formats: 40×50 cm, 60x75 cm, 80×100 cm and 100x125 cm.",
       "colophon": "Photographs produced digitally, 2020–2026. Digital compositing, calibrated and printed in France.",
