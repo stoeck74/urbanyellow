@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URBAN YELLOW — Cédric Stoecklin</title>
+  <meta name="description" content="Série photographique. 24 fragments d&#39;architectures contemporaines traversés par une figure jaune récurrente." />
+  <meta name="author" content="Cédric Stoecklin" />
+  <meta name="keywords" content="Cédric Stoecklin, urban yellow, photographie architecture, photographe Annecy, tirage pigmentaire, art contemporain" />
+  <link rel="canonical" href="https://uy.cedricstoecklin.com" />
+
+  <!-- Open Graph (Facebook, LinkedIn, iMessage, WhatsApp) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="URBAN YELLOW — Cédric Stoecklin" />
+  <meta property="og:description" content="Série photographique. 24 fragments d&#39;architectures contemporaines traversés par une figure jaune récurrente." />
+  <meta property="og:url" content="https://uy.cedricstoecklin.com/" />
+  <meta property="og:image" content="https://uy.cedricstoecklin.com/images/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Cédric Stoecklin" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="URBAN YELLOW — Cédric Stoecklin" />
+  <meta name="twitter:description" content="24 fragments d&#39;architectures contemporaines traversés par une figure jaune récurrente." />
+  <meta name="twitter:image" content="https://uy.cedricstoecklin.com/images/og.jpg" />
+  <!-- Favicon SVG inline, fond jaune + U noir -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- JSON-LD : aide Google à comprendre que c'est un artiste + une œuvre -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://uy.cedricstoecklin.com/#person",
+        "name": "Cédric Stoecklin",
+        "birthDate": "1979",
+        "jobTitle": "Photographe",
+        "url": "https://uy.cedricstoecklin.com/",
+        "email": "hey@cedricstoecklin.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Annecy",
+          "addressCountry": "FR"
+        },
+        "sameAs": ["https://www.instagram.com/cedricstoecklin"]
+      },
+      {
+        "@type": "VisualArtwork",
+        "name": "URBAN YELLOW",
+        "creator": { "@id": "https://uy.cedricstoecklin.com/#person" },
+        "artform": "Photographie",
+        "artMedium": "Tirage pigmentaire sur papier Hahnemühle",
+        "dateCreated": "2020",
+        "description": "Série photographique. 24 fragments d&#39;architectures contemporaines traversés par une figure jaune récurrente.",
+        "image": "https://uy.cedricstoecklin.com/images/og.jpg",
+        "url": "https://uy.cedricstoecklin.com/"
+      }
+    ]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Fraunces"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+          colors: { ink: '#0a0a0a', paper: '#f5f3ef', accent: '#ffd60a' },
+        },
+      },
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <!-- Données images exposées au JS pour le mode Parcours -->
+  <script id="images-data" type="application/json">[{"src":"/images/infini.webp","orientation":"landscape","caption":"infini - 2020"},{"src":"/images/envol.webp","orientation":"landscape","caption":"envol - 2024"},{"src":"/images/paix.webp","orientation":"landscape","caption":"paix - 2022"},{"src":"/images/convergence.webp","orientation":"landscape","caption":"convergence - 2020"},{"src":"/images/escalier.webp","orientation":"portrait","caption":"escalier - 2023"},{"src":"/images/denuit.webp","orientation":"portrait","caption":"de nuit - 2021"},{"src":"/images/z.webp","orientation":"landscape","caption":"Z - 2021"},{"src":"/images/passerelle.webp","orientation":"landscape","caption":"passerelle - 2021"},{"src":"/images/messe.webp","orientation":"portrait","caption":"messe - 2026"},{"src":"/images/acces.webp","orientation":"landscape","caption":"acces - 2025"},{"src":"/images/tiret.webp","orientation":"portrait","caption":"tiret - 2022"},{"src":"/images/orange.webp","orientation":"landscape","caption":"orange - 2022"},{"src":"/images/confrontation.webp","orientation":"portrait","caption":"confrontation - 2023"},{"src":"/images/passage.webp","orientation":"landscape","caption":"passage - 2023"},{"src":"/images/vague.webp","orientation":"landscape","caption":"vague - 2022"},{"src":"/images/courbes.webp","orientation":"portrait","caption":"courbes - 2022"},{"src":"/images/tour.webp","orientation":"landscape","caption":"la tour - 2025"},{"src":"/images/pointe.webp","orientation":"landscape","caption":"pointe - 2022"},{"src":"/images/stair.webp","orientation":"portrait","caption":"/// - 2020"},{"src":"/images/h.webp","orientation":"landscape","caption":"h - 2023"},{"src":"/images/bonbon.webp","orientation":"portrait","caption":"bonbon - 2020"},{"src":"/images/antenne.webp","orientation":"portrait","caption":"antenne - 2021"},{"src":"/images/galerie.webp","orientation":"portrait","caption":"galerie - 2022"},{"src":"/images/reflexion.webp","orientation":"landscape","caption":"rélexion - 2021"}]</script>
+</head>
+<body class="bg-paper text-ink font-sans antialiased" data-mode="index">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 z-40 px-6 md:px-12 py-5 flex justify-between items-center">
+    <div class="flex items-center gap-4">
+      <span class="nav-title font-display text-2xl font-bold mix-blend-difference text-ink opacity-0 hidden md:inline ml-4 "><a href="#top" class="nav-title pointer-auto">urbanyellow</a></span>
+    </div>
+
+    <div class="flex items-center gap-6">
+          <div class="flex gap-2 text-ink/50">
+      <span class="text-xs tracking-widest px-3 py-2 rounded-full border border-ink/20 bg-paper/80 backdrop-blur">
+
+          <a href="/en" class="group text-ink/80 hover:text-ink/100 uppercase">
+            EN<span class="text-ink/25 group-hover:text-ink/100 transition duration-300 lowercase">[glish]</span>
+          </a>
+
+          / 
+
+          <a href="/" class="group text-ink/80 hover:text-ink/100 uppercase">
+            FR<span class="text-ink/25 group-hover:text-ink/100 transition duration-300 lowercase">[ench]</span>
+          </a>
+
+      </span>
+    </div>
+      <!-- Toggle mode -->
+      <button id="mode-toggle" class="group flex items-center gap-2 text-xs uppercase tracking-widest px-3 py-2 rounded-full border border-ink/20 bg-paper/80 backdrop-blur hover:bg-ink hover:text-paper transition-colors" aria-label="Changer de mode d&#39;affichage">
+        <span class="mode-label-index">Grille classique</span>
+        <span class="mode-label-parcours hidden">Grille Interactive</span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" class="transition-transform group-hover:rotate-180">
+          <path d="M3 7h8M7 3v8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-section min-h-screen flex flex-col justify-end px-6 md:px-12 pb-48 pt-32">
+    <p class="hero-tag text-sm uppercase tracking-[0.3em] text-ink/60 mb-6">Un regard subjectif sur l&#39;espace urbain — Cédric Stoecklin · <span class="font-display font-light">2026</span></p>
+    <h1 class="hero-title font-display leading-[0.85] tracking-tight text-[clamp(4rem,16vw,18rem)]">
+      <span class="block hero-mask">
+        <span class="inline-block hero-line">
+          <span class="hero-char" style="--i:0">u</span><span class="hero-char" style="--i:1">r</span><span class="hero-char" style="--i:2">b</span><span class="hero-char" style="--i:3">a</span><span class="hero-char" style="--i:4">n</span><span class="hero-char" style="--i:5">y</span><span class="hero-char" style="--i:6">e</span><span class="hero-char" style="--i:7">l</span><span class="hero-char" style="--i:8">l</span><span class="hero-char" style="--i:9">o</span><span class="hero-char" style="--i:10">w</span>
+        </span>
+      </span>
+    </h1>
+    <p class="hero-intro max-w-3xl md:mt-24 mt-12 font-display text-xl md:text-2xl leading-snug text-ink/60">Une série photographique sur les architectures contemporaines, où apparaît une figure féminine récurrente vêtue de jaune, ajoutée numériquement. Empruntée au motif romantique du Rückenfigur, elle est seuil et balance. Face à la raison géométrique du bâti, elle introduit la courbe, la douceur, l&#39;organique, et rend ces espaces habitables à hauteur d&#39;humain.</p>
+  </section>
+
+  <!-- MODE B : INDEX (masonry) — visible par défaut -->
+  <section id="mode-index" class="px-6 md:px-12 pb-32">
+    <div class="flex justify-between items-baseline mb-8 mx-auto">
+      <p class="text-xs uppercase tracking-widest text-ink/50">Galerie</p>
+      <p class="text-xs uppercase tracking-widest text-ink/50">Cliquez pour agrandir</p>
+    </div>
+
+    <div class="masonry mx-auto">
+      
+        <figure class="masonry-item group cursor-pointer" data-index="0" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/infini.webp" alt="infini - 2020" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">infini - 2020</span>
+            <span class="font-display">01 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="1" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/envol.webp" alt="envol - 2024" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">envol - 2024</span>
+            <span class="font-display">02 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="2" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/paix.webp" alt="paix - 2022" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">paix - 2022</span>
+            <span class="font-display">03 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="3" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/convergence.webp" alt="convergence - 2020" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">convergence - 2020</span>
+            <span class="font-display">04 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="4" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/escalier.webp" alt="escalier - 2023" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">escalier - 2023</span>
+            <span class="font-display">05 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="5" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/denuit.webp" alt="de nuit - 2021" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">de nuit - 2021</span>
+            <span class="font-display">06 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="6" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/z.webp" alt="Z - 2021" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">Z - 2021</span>
+            <span class="font-display">07 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="7" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/passerelle.webp" alt="passerelle - 2021" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">passerelle - 2021</span>
+            <span class="font-display">08 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="8" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/messe.webp" alt="messe - 2026" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">messe - 2026</span>
+            <span class="font-display">09 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="9" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/acces.webp" alt="acces - 2025" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">acces - 2025</span>
+            <span class="font-display">10 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="10" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/tiret.webp" alt="tiret - 2022" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">tiret - 2022</span>
+            <span class="font-display">11 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="11" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/orange.webp" alt="orange - 2022" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">orange - 2022</span>
+            <span class="font-display">12 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="12" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/confrontation.webp" alt="confrontation - 2023" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">confrontation - 2023</span>
+            <span class="font-display">13 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="13" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/passage.webp" alt="passage - 2023" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">passage - 2023</span>
+            <span class="font-display">14 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="14" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/vague.webp" alt="vague - 2022" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">vague - 2022</span>
+            <span class="font-display">15 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="15" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/courbes.webp" alt="courbes - 2022" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">courbes - 2022</span>
+            <span class="font-display">16 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="16" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/tour.webp" alt="la tour - 2025" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">la tour - 2025</span>
+            <span class="font-display">17 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="17" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/pointe.webp" alt="pointe - 2022" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">pointe - 2022</span>
+            <span class="font-display">18 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="18" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/stair.webp" alt="/// - 2020" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">/// - 2020</span>
+            <span class="font-display">19 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="19" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/h.webp" alt="h - 2023" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">h - 2023</span>
+            <span class="font-display">20 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="20" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/bonbon.webp" alt="bonbon - 2020" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">bonbon - 2020</span>
+            <span class="font-display">21 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="21" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/antenne.webp" alt="antenne - 2021" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">antenne - 2021</span>
+            <span class="font-display">22 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="22" data-orientation="portrait">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/galerie.webp" alt="galerie - 2022" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">galerie - 2022</span>
+            <span class="font-display">23 / 24</span>
+          </figcaption>
+        </figure>
+      
+        <figure class="masonry-item group cursor-pointer" data-index="23" data-orientation="landscape">
+          <div class="relative overflow-hidden bg-ink/5">
+            <img src="/images/reflexion.webp" alt="rélexion - 2021" loading="lazy" class="w-full h-auto block transition-transform duration-700 group-hover:scale-[1.03]" />
+            <div class="absolute inset-0 bg-ink/0 group-hover:bg-ink/10 transition-colors"></div>
+          </div>
+          <figcaption class="mt-2 flex justify-between items-baseline text-xs text-ink/60">
+            <span class="font-mono">rélexion - 2021</span>
+            <span class="font-display">24 / 24</span>
+          </figcaption>
+        </figure>
+      
+    </div>
+  </section>
+
+  <!-- MODE A : PARCOURS — Codrops grid-to-preview -->
+  <section id="mode-parcours" class="hidden">
+    
+      <div class="parcours-panel" data-panel="0">
+        <!-- Grille 4x2 plein écran -->
+        <div class="parcours-grid">
+          
+            
+            <figure class="product" data-index="0" data-img="0" data-name="infini - 2020" data-num="01 / 24">
+              <img src="/images/infini.webp" alt="infini - 2020" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="1" data-img="1" data-name="envol - 2024" data-num="02 / 24">
+              <img src="/images/envol.webp" alt="envol - 2024" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="2" data-img="2" data-name="paix - 2022" data-num="03 / 24">
+              <img src="/images/paix.webp" alt="paix - 2022" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="3" data-img="3" data-name="convergence - 2020" data-num="04 / 24">
+              <img src="/images/convergence.webp" alt="convergence - 2020" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="4" data-img="4" data-name="escalier - 2023" data-num="05 / 24">
+              <img src="/images/escalier.webp" alt="escalier - 2023" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="5" data-img="5" data-name="de nuit - 2021" data-num="06 / 24">
+              <img src="/images/denuit.webp" alt="de nuit - 2021" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="6" data-img="6" data-name="Z - 2021" data-num="07 / 24">
+              <img src="/images/z.webp" alt="Z - 2021" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="7" data-img="7" data-name="passerelle - 2021" data-num="08 / 24">
+              <img src="/images/passerelle.webp" alt="passerelle - 2021" class="product-thumb" loading="lazy" />
+            </figure>
+          
+        </div>
+
+        <!-- Preview gauche (s'ouvre quand on hover cols 2-3) -->
+        <div class="product-preview --left">
+          <div class="preview-stage">
+            <img class="preview-img" src="" alt="" />
+            <div class="masked-preview"></div>
+          </div>
+          <div class="product-meta">
+            <span class="product-num font-mono"></span>
+            <p class="product-title font-display"></p>
+          </div>
+        </div>
+
+        <!-- Preview droite (s'ouvre quand on hover cols 0-1) -->
+        <div class="product-preview --right">
+          <div class="preview-stage">
+            <img class="preview-img" src="" alt="" />
+            <div class="masked-preview"></div>
+          </div>
+          <div class="product-meta">
+            <span class="product-num font-mono"></span>
+            <p class="product-title font-display"></p>
+          </div>
+        </div>
+      </div>
+    
+      <div class="parcours-panel" data-panel="1">
+        <!-- Grille 4x2 plein écran -->
+        <div class="parcours-grid">
+          
+            
+            <figure class="product" data-index="0" data-img="8" data-name="messe - 2026" data-num="09 / 24">
+              <img src="/images/messe.webp" alt="messe - 2026" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="1" data-img="9" data-name="acces - 2025" data-num="10 / 24">
+              <img src="/images/acces.webp" alt="acces - 2025" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="2" data-img="10" data-name="tiret - 2022" data-num="11 / 24">
+              <img src="/images/tiret.webp" alt="tiret - 2022" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="3" data-img="11" data-name="orange - 2022" data-num="12 / 24">
+              <img src="/images/orange.webp" alt="orange - 2022" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="4" data-img="12" data-name="confrontation - 2023" data-num="13 / 24">
+              <img src="/images/confrontation.webp" alt="confrontation - 2023" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="5" data-img="13" data-name="passage - 2023" data-num="14 / 24">
+              <img src="/images/passage.webp" alt="passage - 2023" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="6" data-img="14" data-name="vague - 2022" data-num="15 / 24">
+              <img src="/images/vague.webp" alt="vague - 2022" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="7" data-img="15" data-name="courbes - 2022" data-num="16 / 24">
+              <img src="/images/courbes.webp" alt="courbes - 2022" class="product-thumb" loading="lazy" />
+            </figure>
+          
+        </div>
+
+        <!-- Preview gauche (s'ouvre quand on hover cols 2-3) -->
+        <div class="product-preview --left">
+          <div class="preview-stage">
+            <img class="preview-img" src="" alt="" />
+            <div class="masked-preview"></div>
+          </div>
+          <div class="product-meta">
+            <span class="product-num font-mono"></span>
+            <p class="product-title font-display"></p>
+          </div>
+        </div>
+
+        <!-- Preview droite (s'ouvre quand on hover cols 0-1) -->
+        <div class="product-preview --right">
+          <div class="preview-stage">
+            <img class="preview-img" src="" alt="" />
+            <div class="masked-preview"></div>
+          </div>
+          <div class="product-meta">
+            <span class="product-num font-mono"></span>
+            <p class="product-title font-display"></p>
+          </div>
+        </div>
+      </div>
+    
+      <div class="parcours-panel" data-panel="2">
+        <!-- Grille 4x2 plein écran -->
+        <div class="parcours-grid">
+          
+            
+            <figure class="product" data-index="0" data-img="16" data-name="la tour - 2025" data-num="17 / 24">
+              <img src="/images/tour.webp" alt="la tour - 2025" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="1" data-img="17" data-name="pointe - 2022" data-num="18 / 24">
+              <img src="/images/pointe.webp" alt="pointe - 2022" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="2" data-img="18" data-name="/// - 2020" data-num="19 / 24">
+              <img src="/images/stair.webp" alt="/// - 2020" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="3" data-img="19" data-name="h - 2023" data-num="20 / 24">
+              <img src="/images/h.webp" alt="h - 2023" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="4" data-img="20" data-name="bonbon - 2020" data-num="21 / 24">
+              <img src="/images/bonbon.webp" alt="bonbon - 2020" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="5" data-img="21" data-name="antenne - 2021" data-num="22 / 24">
+              <img src="/images/antenne.webp" alt="antenne - 2021" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="6" data-img="22" data-name="galerie - 2022" data-num="23 / 24">
+              <img src="/images/galerie.webp" alt="galerie - 2022" class="product-thumb" loading="lazy" />
+            </figure>
+          
+            
+            <figure class="product" data-index="7" data-img="23" data-name="rélexion - 2021" data-num="24 / 24">
+              <img src="/images/reflexion.webp" alt="rélexion - 2021" class="product-thumb" loading="lazy" />
+            </figure>
+          
+        </div>
+
+        <!-- Preview gauche (s'ouvre quand on hover cols 2-3) -->
+        <div class="product-preview --left">
+          <div class="preview-stage">
+            <img class="preview-img" src="" alt="" />
+            <div class="masked-preview"></div>
+          </div>
+          <div class="product-meta">
+            <span class="product-num font-mono"></span>
+            <p class="product-title font-display"></p>
+          </div>
+        </div>
+
+        <!-- Preview droite (s'ouvre quand on hover cols 0-1) -->
+        <div class="product-preview --right">
+          <div class="preview-stage">
+            <img class="preview-img" src="" alt="" />
+            <div class="masked-preview"></div>
+          </div>
+          <div class="product-meta">
+            <span class="product-num font-mono"></span>
+            <p class="product-title font-display"></p>
+          </div>
+        </div>
+      </div>
+    
+  </section>
+
+  <!-- TIMELINE bar — toujours en bas -->
+  <aside id="timeline" class="fixed bottom-0 left-0 right-0 z-30 px-4 py-3 bg-paper/90 backdrop-blur-md border-t border-ink/10">
+    <div class="flex items-center gap-3 mx-auto">
+      <span class="text-[10px] uppercase tracking-widest text-ink/50 font-mono whitespace-nowrap hidden md:inline" id="timeline-counter">01 / 24</span>
+      <div class="flex-1 overflow-x-auto scrollbar-hide">
+        <div class="flex gap-1.5 min-w-max">
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="0" aria-label="Image 1">
+              <img src="/images/infini.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="1" aria-label="Image 2">
+              <img src="/images/envol.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="2" aria-label="Image 3">
+              <img src="/images/paix.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="3" aria-label="Image 4">
+              <img src="/images/convergence.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="4" aria-label="Image 5">
+              <img src="/images/escalier.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="5" aria-label="Image 6">
+              <img src="/images/denuit.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="6" aria-label="Image 7">
+              <img src="/images/z.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="7" aria-label="Image 8">
+              <img src="/images/passerelle.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="8" aria-label="Image 9">
+              <img src="/images/messe.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="9" aria-label="Image 10">
+              <img src="/images/acces.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="10" aria-label="Image 11">
+              <img src="/images/tiret.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="11" aria-label="Image 12">
+              <img src="/images/orange.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="12" aria-label="Image 13">
+              <img src="/images/confrontation.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="13" aria-label="Image 14">
+              <img src="/images/passage.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="14" aria-label="Image 15">
+              <img src="/images/vague.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="15" aria-label="Image 16">
+              <img src="/images/courbes.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="16" aria-label="Image 17">
+              <img src="/images/tour.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="17" aria-label="Image 18">
+              <img src="/images/pointe.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="18" aria-label="Image 19">
+              <img src="/images/stair.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="19" aria-label="Image 20">
+              <img src="/images/h.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="20" aria-label="Image 21">
+              <img src="/images/bonbon.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="21" aria-label="Image 22">
+              <img src="/images/antenne.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="22" aria-label="Image 23">
+              <img src="/images/galerie.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+            <button class="timeline-thumb group relative shrink-0 w-8 h-8 md:w-10 md:h-10 overflow-hidden" data-index="23" aria-label="Image 24">
+              <img src="/images/reflexion.webp" alt="" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" />
+            </button>
+          
+        </div>
+      </div>
+      <button id="timeline-collapse" class="text-[10px] uppercase tracking-widest text-ink/50 hover:text-ink whitespace-nowrap" aria-label="Réduire">Réduire</button>
+    </div>
+  </aside>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="fixed inset-0 z-50 bg-ink/95 hidden items-center justify-center p-6 md:p-12" role="dialog" aria-modal="true">
+    <button class="absolute top-6 right-6 text-paper/70 hover:text-paper text-2xl" id="lightbox-close" aria-label="Fermer">×</button>
+    <button class="absolute left-6 top-1/2 -translate-y-1/2 text-paper/70 hover:text-paper text-3xl" id="lightbox-prev" aria-label="Précédente">‹</button>
+    <button class="absolute right-6 top-1/2 -translate-y-1/2 text-paper/70 hover:text-paper text-3xl" id="lightbox-next" aria-label="Suivante">›</button>
+    <figure class="max-w-[90vw] max-h-[85vh] flex flex-col items-center gap-4">
+      <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[75vh] object-contain" />
+      <figcaption class="text-paper/70 text-sm flex gap-6">
+        <span id="lightbox-caption"></span>
+        <span id="lightbox-counter" class="font-mono"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer border-t border-ink/10 px-6 md:px-12 py-16">
+    <div class="site-footer__inner max-w-[1800px] mx-auto w-full">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-14 text-sm leading-relaxed">
+
+        <!-- COL 1 : bio / démarche -->
+        <div class="space-y-8">
+          <div>
+            <p class="font-display text-xl font-semibold tracking-tight">CÉDRIC STOECKLIN</p>
+            <p class="text-ink/60 mt-1">Né en 1979, vit et travaille à Annecy</p>
+            <p class="mt-3">
+              <a href="https://www.cedricstoecklin.com" target="_blank" rel="noopener" class="underline underline-offset-4 decoration-ink/30 hover:decoration-accent">www.cedricstoecklin.com</a><br />
+              <a href="mailto:hey@cedricstoecklin.com" class="underline underline-offset-4 decoration-ink/30 hover:decoration-accent">hey@cedricstoecklin.com</a>
+            </p>
+          </div>
+
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-2">Démarche</p>
+            <p class="text-ink/80">
+              Développe depuis 2020 <span class="font-semibold">URBAN YELLOW</span>, recherche photographique personnelle autour de l'insertion d'une figure récurrente dans des architectures contemporaines.
+            </p>
+          </div>
+
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-2">Commande publique</p>
+            <p class="text-ink/80">
+              <span class="font-mono text-ink/50 mr-2">2022</span>Déclinaison territoriale de la série URBAN YELLOW, commande acquise par la Communauté d&#39;agglomération Paris-Saclay.
+            </p>
+          </div>
+
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-2">Publications</p>
+            
+              <p class="text-ink/80">
+                <span class="font-mono text-ink/50 mr-2">2026</span>L&#39;Œil de la Photographie <span class="text-ink/50 text-xs">(en ligne)</span>
+              </p>
+            
+              <p class="text-ink/80">
+                <span class="font-mono text-ink/50 mr-2">2026</span>Openeye Magazine <span class="text-ink/50 text-xs">(à paraître, septembre)</span>
+              </p>
+            
+          </div>
+
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-2">Activité</p>
+            <p class="text-ink/80">
+              Photographe d&#39;architecture et de design depuis 2019, Annecy.
+            </p>
+          </div>
+        </div>
+
+        <!-- COL 2 : liste des œuvres -->
+        <div>
+          <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-4">Liste des œuvres</p>
+          <p class="text-ink/70 text-xs leading-relaxed">
+            Photographies, tirages pigmentaires sur papier Hahnemühle. Édition de 13 + 2EA. Formats disponibles: 40×50 cm, 60x75 cm, 80×100 cm et 100x125 cm.
+          </p>
+          <ul class="mt-5 divide-y divide-ink/10 font-mono text-[11px] uppercase tracking-wider">
+            <li class="flex justify-between py-2"><span>L'envol</span><span class="text-ink/50">2024</span></li>
+            <li class="flex justify-between py-2"><span>Paix</span><span class="text-ink/50">2022</span></li>
+            <li class="flex justify-between py-2"><span>Convergence</span><span class="text-ink/50">2020</span></li>
+            <li class="flex justify-between py-2"><span>Messe</span><span class="text-ink/50">2026</span></li>
+            <li class="flex justify-between py-2"><span>Accès</span><span class="text-ink/50">2025</span></li>
+            <li class="flex justify-between py-2"><span>La tour</span><span class="text-ink/50">2025</span></li>
+            <li class="flex justify-between py-2"><span>H</span><span class="text-ink/50">2023</span></li>
+            <li class="flex justify-between py-2"><span>Passage</span><span class="text-ink/50">2023</span></li>
+            <li class="flex justify-between py-2"><span>Escalier</span><span class="text-ink/50">2023</span></li>
+            <li class="flex justify-between py-2"><span>Confrontation</span><span class="text-ink/50">2023</span></li>
+            <li class="flex justify-between py-2"><span>Courbes</span><span class="text-ink/50">2022</span></li>
+            <li class="flex justify-between py-2"><span>Galerie</span><span class="text-ink/50">2022</span></li>
+            <li class="flex justify-between py-2"><span>Orange</span><span class="text-ink/50">2022</span></li>
+            <li class="flex justify-between py-2"><span>Pointe</span><span class="text-ink/50">2022</span></li>
+            <li class="flex justify-between py-2"><span>Tiret</span><span class="text-ink/50">2022</span></li>
+            <li class="flex justify-between py-2"><span>Vague</span><span class="text-ink/50">2022</span></li>
+            <li class="flex justify-between py-2"><span>Antenne</span><span class="text-ink/50">2021</span></li>
+            <li class="flex justify-between py-2"><span>De nuit</span><span class="text-ink/50">2021</span></li>
+            <li class="flex justify-between py-2"><span>Passerelle</span><span class="text-ink/50">2021</span></li>
+            <li class="flex justify-between py-2"><span>Réflexion</span><span class="text-ink/50">2021</span></li>
+            <li class="flex justify-between py-2"><span>Z</span><span class="text-ink/50">2021</span></li>
+            <li class="flex justify-between py-2"><span>Bonbon</span><span class="text-ink/50">2020</span></li>
+            <li class="flex justify-between py-2"><span>Infini</span><span class="text-ink/50">2020</span></li>
+            <li class="flex justify-between py-2"><span>///</span><span class="text-ink/50">2020</span></li>
+          </ul>
+        </div>
+
+        <!-- COL 3 : colophon / acquisition -->
+        <div class="space-y-8">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-2">Colophon</p>
+            <p class="text-ink/80">
+              Prises de vue réalisées au format numérique, 2020–2026. Post-production numérique en insertion, tirages calibrés et réalisés en France.
+            </p>
+          </div>
+
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-2">Note d&#39;intention</p>
+            <p class="text-ink/80 leading-7"> 
+              <span class="font-bold">URBAN YELLOW</span> prend place dans une photographie contemporaine attentive au construit. La série s'intéresse aux architectures contemporaines, souvent brutalistes ou minimalistes, choisies pour leur géométrie et leur manière de découper la lumière. Le bâti n'y est pas documenté. Il est composé, cadré, traité comme un sujet à part entière.<br /><br />Dans ces architectures apparaît une figure récurrente vêtue de jaune, toujours la même, toujours seule, presque toujours vue de dos. Elle n'est pas photographiée mais ajoutée : chaque image est une composition construite. La figure emprunte au motif du Rückenfigur, cette silhouette de dos héritée de la peinture romantique, transposée ici dans l'architecture contemporaine : un seuil, une présence anonyme, mais aussi une balance sans laquelle la composition ne tiendrait pas.<br /><br />Qu'elle soit une femme n'est pas neutre. Face au bâti, à ses angles, sa raison géométrique, son autorité froide, elle introduit ce qu'il ne porte pas : une courbe, une douceur, quelque chose d'organique et de vivant. Elle ne s'oppose pas à l'architecture, elle la tempère et la rend habitable.
+            </p>
+          </div>
+          
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-2">Suivre</p>
+            <ul class="space-y-1">
+              <li><a href="https://www.instagram.com/cedricstoecklin_photographe/" class="underline underline-offset-4 decoration-ink/30 hover:decoration-accent">Instagram — @cedricstoecklin</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-ink/50 mb-2">Acquisition</p>
+            <p class="text-ink/80">
+              Tirages disponibles sur commande. Chaque pièce est livrée signée, numérotée et accompagnée d&#39;un certificat d&#39;authenticité.
+            </p>
+            <a href="mailto:hey@cedricstoecklin.com?subject=URBAN%20YELLOW%20%E2%80%94%20demande%20de%20tirage" class="inline-block mt-4 text-xs uppercase tracking-widest border border-ink/20 px-4 py-2 rounded-full hover:bg-ink hover:text-paper transition-colors">
+              Demander un tirage →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bas de footer -->
+      <div class="mt-12 pt-6 border-t border-ink/10 flex flex-col md:flex-row justify-between items-start md:items-center gap-3 text-[11px] uppercase tracking-widest text-ink/50">
+        <span>© 2026 Cédric Stoecklin — Tous droits réservés</span>
+        <span>Urban Yellow — 24 fragments, 2020–2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

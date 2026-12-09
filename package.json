@@ -4,11 +4,13 @@
   "description": "Portfolio graphique avec Node, EJS, Tailwind & GSAP",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "build": "node build.js"
   },
   "dependencies": {
-    "ejs": "^3.1.10",
+    "ejs": "^3.1.10"
+  },
+  "devDependencies": {
     "express": "^4.19.2"
   }
 }
